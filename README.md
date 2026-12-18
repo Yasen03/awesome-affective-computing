@@ -50,6 +50,7 @@ This repository is a curated collection of research papers, datasets, and toolki
 <a id="surveys-reviews"></a>
 ## 📚 Surveys & Reviews
 
+- ![CSUR](https://img.shields.io/badge/CSUR-orange?style=flat) ![2026](https://img.shields.io/badge/2026-lightgrey?style=flat) **Facial Expression and Behavior Modeling from Digital Avatars to Expressive Humanoid Robots: A Review** | [[Paper](https://doi.org/10.1145/3856804)] [[Paper List](https://github.com/CodeZx6/Awesome-Expressive-Humanoid-Faces)]
 - ![arXiv](https://img.shields.io/badge/-arXiv-b31b1b?style=flat&logo=arxiv&logoColor=white) ![2025.12](https://img.shields.io/badge/2025.12-lightgrey?style=flat) **Computational emotion analysis with multimodal LLMs: Current evidence on an emerging methodological opportunity** | [[Paper](https://arxiv.org/pdf/2512.10882v1)]
 - ![arXiv](https://img.shields.io/badge/-arXiv-b31b1b?style=flat&logo=arxiv&logoColor=white) ![2025.11](https://img.shields.io/badge/2025.11-lightgrey?style=flat) **Intelligent Agents with Emotional Intelligence: Current Trends, Challenges, and Future Prospects** | [[Paper](https://arxiv.org/pdf/2511.20657)]
 - ![arXiv](https://img.shields.io/badge/-arXiv-b31b1b?style=flat&logo=arxiv&logoColor=white) ![2025.11](https://img.shields.io/badge/2025.11-lightgrey?style=flat) **Rethinking Facial Expression Recognition in the Era of Multimodal Large Language Models** | [[Paper](https://arxiv.org/pdf/2511.00389v1)] [[Code](https://github.com/zfkarl/UniFER)]
@@ -269,6 +270,7 @@ This repository is a curated collection of research papers, datasets, and toolki
 
 <a id="facial-physiological"></a>
 ### Facial & Physiological Affective Perception
+- ![arXiv](https://img.shields.io/badge/-arXiv-b31b1b?style=flat&logo=arxiv&logoColor=white) ![2026.02](https://img.shields.io/badge/2026.02-lightgrey?style=flat) **Learning Physiology-Informed Vocal Spectrotemporal Representations for Speech Emotion Recognition** (PhysioSER) | [[Paper](https://arxiv.org/abs/2602.13259)]
 - ![TAC](https://img.shields.io/badge/TAC-orange?style=flat) ![2026](https://img.shields.io/badge/2026-lightgrey?style=flat) **Bidirectional Learning of Facial Action Units and Expressions via Structured Semantic Mapping across Heterogeneous Datasets** (SSM) | [[Paper](https://arxiv.org/abs/2604.10541)] [[DOI](https://doi.org/10.1109/TAFFC.2026.3722867)] [[Code](https://github.com/MSA-LMC/SSM)]
 - ![TAC](https://img.shields.io/badge/TAC-orange?style=flat) ![2026](https://img.shields.io/badge/2026-lightgrey?style=flat) **Static for Dynamic: Towards a Deeper Understanding of Dynamic Facial Expressions Using Static Expression Data** (S4D) | [[Paper](https://doi.org/10.1109/TAFFC.2025.3623135)] [[arXiv](https://arxiv.org/abs/2409.06154)] [[Code](https://github.com/MSA-LMC/S4D)] [[Models](https://huggingface.co/cyinen/S4D)]
 - ![arXiv](https://img.shields.io/badge/-arXiv-b31b1b?style=flat&logo=arxiv&logoColor=white) ![2025.11](https://img.shields.io/badge/2025.11-lightgrey?style=flat) **Facial-R1: Aligning Reasoning and Recognition for Facial Emotion Analysis** | [[Paper](https://arxiv.org/pdf/2511.10254v1)] [[Code](https://github.com/RobitsG/Facial-R1)]
@@ -292,6 +294,7 @@ This repository is a curated collection of research papers, datasets, and toolki
 <a id="affective-generation"></a>
 ## 🗣️ Affective Generation & Synthesis
 
+- ![NeurIPS](https://img.shields.io/badge/NeurIPS-blue?style=flat) ![2026](https://img.shields.io/badge/2026-lightgrey?style=flat) **DUET: Unified Dual-Space Emotion Control for Diffusion and Flow-Matching Driven Text-to-Speech** | [[Paper](https://openreview.net/forum?id=H6xBJ7xXPy)] [[Demo](https://codezx6.github.io/duet-demo-fresh/)]
 - ![TAC](https://img.shields.io/badge/TAC-orange?style=flat) ![2025](https://img.shields.io/badge/2025-lightgrey?style=flat) **Hierarchical Control of Emotion Rendering in Speech Synthesis** | [[Paper](https://arxiv.org/pdf/2412.12498)]
 - ![TAC](https://img.shields.io/badge/TAC-orange?style=flat) ![2025](https://img.shields.io/badge/2025-lightgrey?style=flat) **Empathetic Response Generation Through Multi-Modality** | [[Paper](https://ieeexplore.ieee.org/document/11129652)]
 - ![TAC](https://img.shields.io/badge/TAC-orange?style=flat) ![2025](https://img.shields.io/badge/2025-lightgrey?style=flat) **From Extraction to Generation: Multimodal Emotion-Cause Pair Generation in Conversations** | [[Paper](https://ieeexplore.ieee.org/document/10640186)]

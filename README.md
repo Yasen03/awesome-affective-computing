@@ -334,6 +334,7 @@ This repository is a curated collection of research papers, datasets, and toolki
 - [Awesome-Sentiment-Analysis](https://github.com/Ait-S/Awesome-Sentiment-Analysis)
 - [Awesome-Emotion-Recognition-Reasoning](https://github.com/yuntaoshou/Awesome-Emotion-Reasoning)
 - [Awesome-Multimodal-ML](https://github.com/pliang279/awesome-multimodal-ml)
+- [Awesome-MLLM-MSA](https://github.com/MMAC-Framework/Awesome-MLLM-MSA) — Protocol-audited papers, leaderboards, datasets, and evaluation guidance for LLM/MLLM multimodal sentiment analysis.
 
 ## 🤝 Contributors
 
